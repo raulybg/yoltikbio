@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>YoltikBio | Voluntariado & Tecnología Biomédica</title>
+  <title>YoltikBio | Impacto Social & Innovación Tecnológica</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
   <style>
+    section[id] { scroll-margin-top: 64px; }
     body {
       font-family: 'Inter', sans-serif;
       background-color: #09090b;
@@ -39,9 +40,10 @@
       <a href="#" class="font-mono font-bold text-lg tracking-tight text-white">
         <span class="text-red-500">&lt;</span>YoltikBio<span class="text-red-500">/&gt;</span>
       </a>
-      <div class="hidden sm:flex space-x-8 text-sm font-medium text-zinc-400">
+      <div class="hidden sm:flex space-x-5 text-sm font-medium text-zinc-400">
         <a href="#voluntariado" class="hover:text-white transition">Voluntariado</a>
         <a href="#proyectos" class="hover:text-white transition">Proyectos</a>
+        <a href="#servicios" class="hover:text-white transition">Servicios</a>
         <a href="#fundador" class="hover:text-red-400 transition">Fundador</a>
       </div>
     </div>
@@ -63,17 +65,18 @@
       </h1>
 
       <p class="text-zinc-400 text-lg sm:text-xl max-w-2xl leading-relaxed mb-10">
-        Colectivo de innovación biomédica enfocado en crear dispositivos de asistencia para niños con discapacidad, soluciones para adultos mayores y herramientas de IA accesibles.
+        Somos un grupo de ingeniería biomédica en formación que busca impulsar un voluntariado tecnológico al servicio de la sociedad. Nuestro objetivo es desarrollar soluciones accesibles para personas con discapacidad, adultos mayores y comunidades que puedan beneficiarse de la ingeniería, la ciencia y la innovación.
       </p>
 
       <div class="flex flex-wrap gap-4">
         <!-- Botón directo a MediClara -->
-        <a href="https://mediclara.onrender.com" target="_blank" class="px-6 py-3.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm transition shadow-lg shadow-red-600/20 active:scale-95">
-          Probar MediClara (En vivo) ↗
+        <a href="https://mediclara-a83d.onrender.com/" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm transition shadow-lg shadow-red-600/20 active:scale-95">
+          Probar MediClara (Beta) ↗
         </a>
         <a href="#voluntariado" class="px-6 py-3.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-200 font-semibold text-sm transition active:scale-95">
           Sobre el Voluntariado
         </a>
+        <a href="#servicios" class="px-6 py-3.5 rounded-xl border border-red-500/40 text-red-400 hover:bg-red-500/10 font-semibold text-sm transition">Solicitar un proyecto →</a>
       </div>
     </div>
   </section>
@@ -96,7 +99,7 @@
           <div class="text-red-500 font-mono text-sm mb-2">01 // Niñez</div>
           <h3 class="text-lg font-bold text-white mb-2">Dispositivos para niños con discapacidad</h3>
           <p class="text-sm text-zinc-400 leading-relaxed">
-            Diseño y fabricación de prótesis funcionales de bajo costo, órtesis impresas en 3D y adaptaciones tecnológicas personalizadas.
+            Exploración de dispositivos de asistencia de bajo costo, adaptaciones tecnológicas y prototipos impresos en 3D, con acompañamiento profesional.
           </p>
         </div>
 
@@ -112,7 +115,7 @@
           <div class="text-red-500 font-mono text-sm mb-2">03 // Comunidad</div>
           <h3 class="text-lg font-bold text-white mb-2">Brigadas y soporte técnico</h3>
           <p class="text-sm text-zinc-400 leading-relaxed">
-            Mantenimiento preventivo básico de equipo médico en clínicas comunitarias y apoyo tecnológico gratuito a pacientes.
+            Propuesta de brigadas de apoyo tecnológico, educación y colaboración con profesionales para atender necesidades de la comunidad.
           </p>
         </div>
       </div>
@@ -124,7 +127,8 @@
     <div class="max-w-5xl mx-auto">
       <div class="mb-14 fade-up">
         <p class="font-mono text-xs text-red-500 uppercase tracking-widest mb-2">// Ecosistema de Proyectos</p>
-        <h2 class="text-3xl font-bold text-white">Desarrollos & Prototipos</h2>
+        <h2 class="text-3xl font-bold text-white">Proyectos realizados & en desarrollo</h2>
+        <p class="text-zinc-400 mt-3 max-w-2xl">Conoce nuestras iniciativas de software, electrónica y tecnología biomédica, desde prototipos experimentales hasta plataformas digitales en fase beta.</p>
       </div>
 
       <div class="grid md:grid-cols-2 gap-6">
@@ -134,7 +138,7 @@
           <div>
             <div class="flex justify-between items-start mb-4">
               <span class="px-2.5 py-1 text-xs font-mono bg-red-500/10 text-red-400 border border-red-500/20 rounded-md">IA & Salud Digital</span>
-              <span class="text-xs font-mono text-emerald-400">● En línea</span>
+              <span class="text-xs font-mono text-emerald-400">● Beta disponible</span>
             </div>
             <h3 class="text-xl font-bold text-white mb-2 group-hover:text-red-400 transition">MediClara</h3>
             <p class="text-sm text-zinc-400 leading-relaxed mb-4">
@@ -148,7 +152,7 @@
               <span class="bg-zinc-800 px-2 py-1 rounded">Tavily API</span>
               <span class="bg-zinc-800 px-2 py-1 rounded">PWA</span>
             </div>
-            <a href="https://mediclara.onrender.com" target="_blank" class="inline-flex items-center text-sm font-semibold text-red-400 hover:text-red-300 transition">
+            <a href="https://mediclara-a83d.onrender.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-sm font-semibold text-red-400 hover:text-red-300 transition">
               Abrir aplicación →
             </a>
           </div>
@@ -178,11 +182,11 @@
           <div>
             <div class="flex justify-between items-start mb-4">
               <span class="px-2.5 py-1 text-xs font-mono bg-red-500/10 text-red-400 border border-red-500/20 rounded-md">Hardware Biomédico</span>
-              <span class="text-xs font-mono text-emerald-400">● Prototipo funcional</span>
+              <span class="text-xs font-mono text-emerald-400">🏆 1er lugar Teco Week 2026</span>
             </div>
-            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-red-400 transition">Robot de RCP Accesible</h3>
+            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-red-400 transition">OCELO R-1 | Robot de RCP</h3>
             <p class="text-sm text-zinc-400 leading-relaxed mb-4">
-              Prototipo funcional automatizado de reanimación cardiopulmonar controlado por ESP32, con actuador lineal, retroalimentación visual en pantalla circular RGB, guía de audio MP3 y control de ritmo cardíaco.
+              Prototipo experimental de compresiones torácicas mecánicas para demostraciones en maniquí, con ESP32, actuador lineal, interfaz visual y guía de audio. Primer lugar en modalidad de presentación de Teco Week 2026. No validado para uso clínico.
             </p>
           </div>
           <div class="flex flex-wrap gap-2 font-mono text-[11px] text-zinc-400">
@@ -192,22 +196,22 @@
           </div>
         </div>
 
-        <!-- Proyecto 4: Mascota Biomédica & Hidrogel -->
+        <!-- Proyecto 4: Mascota Biomédica -->
         <div class="fade-up group bg-zinc-900/60 border border-zinc-800 hover:border-red-500/50 rounded-2xl p-6 transition duration-300 flex flex-col justify-between">
           <div>
             <div class="flex justify-between items-start mb-4">
-              <span class="px-2.5 py-1 text-xs font-mono bg-red-500/10 text-red-400 border border-red-500/20 rounded-md">IoT & Biomateriales</span>
-              <span class="text-xs font-mono text-emerald-400">🏆 1er Lugar Química</span>
+              <span class="px-2.5 py-1 text-xs font-mono bg-red-500/10 text-red-400 border border-red-500/20 rounded-md">IoT & Asistencia</span>
+              <span class="text-xs font-mono text-emerald-400">● Prototipo experimental</span>
             </div>
-            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-red-400 transition">Mascota ESP32 & Hidrogeles</h3>
+            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-red-400 transition">Mascota Biomédica ESP32</h3>
             <p class="text-sm text-zinc-400 leading-relaxed mb-4">
-              Asistente interactivo impreso en 3D con sensor de pulso (PPG) y rastreo GPS/SIM para cuidado pediátrico/geriátrico, además de desarrollo de apósitos de hidrogel de alginato sensibles al pH.
+              Prototipo de asistente interactivo para explorar aplicaciones de acompañamiento pediátrico y geriátrico, con sensores de pulso e integración de conectividad y localización en desarrollo.
             </p>
           </div>
           <div class="flex flex-wrap gap-2 font-mono text-[11px] text-zinc-400">
             <span class="bg-zinc-800 px-2 py-1 rounded">ESP32</span>
             <span class="bg-zinc-800 px-2 py-1 rounded">Sensores PPG</span>
-            <span class="bg-zinc-800 px-2 py-1 rounded">Biomateriales</span>
+            <span class="bg-zinc-800 px-2 py-1 rounded">IoT</span>
           </div>
         </div>
 
@@ -215,7 +219,50 @@
     </div>
   </section>
 
-  <!-- 4. Espacio del Fundador (Tu perfil personal) -->
+  <!-- 4. Servicios tecnológicos -->
+  <section id="servicios" class="py-24 px-6 border-t border-zinc-900 bg-zinc-950/50">
+    <div class="max-w-5xl mx-auto">
+      <div class="fade-up mb-10">
+        <p class="font-mono text-xs text-red-500 uppercase tracking-widest mb-2">// Innovación a tu medida</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">¿Tienes una idea? Hagámosla realidad.</h2>
+        <p class="text-zinc-400 max-w-3xl leading-relaxed">Ofrecemos servicios tecnológicos independientes y remunerados para emprendedores, negocios y personas que buscan transformar una necesidad en una solución digital o electrónica. Cada proyecto se cotiza según su alcance, materiales y complejidad.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-6 fade-up">
+        <article class="bg-zinc-900/60 border border-zinc-800 hover:border-red-500/50 transition rounded-2xl p-6">
+          <p class="font-mono text-xs text-red-400 mb-3">01 // SERVICIO</p>
+          <h3 class="text-xl font-bold text-white mb-2">Desarrollo web</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed mb-4">Sitios web, portafolios, páginas para negocios, formularios y paneles de visualización de datos.</p>
+          <p class="font-mono text-xs text-zinc-500">HTML · CSS · JavaScript · Python</p>
+        </article>
+        <article class="bg-zinc-900/60 border border-zinc-800 hover:border-red-500/50 transition rounded-2xl p-6">
+          <p class="font-mono text-xs text-red-400 mb-3">02 // SERVICIO</p>
+          <h3 class="text-xl font-bold text-white mb-2">Electrónica e IoT</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed mb-4">Integración de sensores, ESP32 y Arduino, sistemas de monitoreo, alertas y conectividad Wi-Fi.</p>
+          <p class="font-mono text-xs text-zinc-500">ESP32 · Arduino · C/C++</p>
+        </article>
+        <article class="bg-zinc-900/60 border border-zinc-800 hover:border-red-500/50 transition rounded-2xl p-6">
+          <p class="font-mono text-xs text-red-400 mb-3">03 // SERVICIO</p>
+          <h3 class="text-xl font-bold text-white mb-2">Prototipado tecnológico</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed mb-4">Pruebas de concepto, integración de hardware y software, y prototipos electrónicos para validar ideas.</p>
+          <p class="font-mono text-xs text-zinc-500">Hardware · Firmware · Prototipos</p>
+        </article>
+        <article class="bg-zinc-900/60 border border-zinc-800 hover:border-red-500/50 transition rounded-2xl p-6">
+          <p class="font-mono text-xs text-red-400 mb-3">04 // SERVICIO</p>
+          <h3 class="text-xl font-bold text-white mb-2">Automatización y soluciones digitales</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed mb-4">Herramientas para simplificar tareas repetitivas, recopilar datos y resolver necesidades específicas de pequeños negocios.</p>
+          <p class="font-mono text-xs text-zinc-500">Python · APIs · Dashboards</p>
+        </article>
+      </div>
+      <div class="fade-up mt-8 p-6 sm:p-8 rounded-2xl border border-red-500/30 bg-zinc-900/60">
+        <h3 class="text-xl font-bold text-white mb-3">De la idea al prototipo</h3>
+        <p class="text-sm text-zinc-400 mb-5">Cuéntanos qué necesitas. Revisaremos la viabilidad, definiremos el alcance y te enviaremos una propuesta de costo y tiempo de entrega antes de comenzar.</p>
+        <a href="mailto:raulybg2007@gmail.com?subject=Solicitud%20de%20cotizaci%C3%B3n%20%7C%20YoltikBio&amp;body=Hola%2C%20me%20interesa%20solicitar%20un%20proyecto.%0A%0ANombre%3A%0ATipo%20de%20servicio%3A%0ADescripci%C3%B3n%20de%20la%20idea%20o%20problema%3A%0APresupuesto%20aproximado%3A%0AFecha%20deseada%3A%0A" class="inline-flex px-6 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm transition">Solicitar cotización →</a>
+        <p class="mt-4 text-xs text-zinc-500">Los servicios comerciales son independientes del voluntariado. Los prototipos experimentales no sustituyen dispositivos médicos certificados ni servicios clínicos profesionales.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Espacio del Fundador (Tu perfil personal) -->
   <section id="fundador" class="py-20 px-6 border-t border-zinc-900 bg-zinc-950/60">
     <div class="max-w-4xl mx-auto fade-up bg-zinc-900/50 border border-zinc-800 rounded-2xl p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
       <div>
@@ -225,13 +272,14 @@
           Estudiante de Ingeniería Biomédica en la UAG (Guadalajara, Jal.), técnico en electrónica y microsoldadura. Apasionado por unir hardware, software e impacto social.
         </p>
       </div>
-      <div class="flex flex-wrap gap-3 shrink-0">
-        <a href="https://www.linkedin.com/in/ra%C3%BAl-brambila-guzm%C3%A1n-86865a38a/" target="_blank" class="px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-sm font-semibold transition">
+      <div class="flex flex-wrap gap-3 sm:max-w-[280px]">
+        <a href="https://www.linkedin.com/in/ra%C3%BAl-brambila-guzm%C3%A1n-86865a38a/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-sm font-semibold transition">
           LinkedIn
         </a>
-        <a href="https://github.com/raulybg" target="_blank" class="px-5 py-2.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-200 text-sm font-semibold transition">
+        <a href="https://github.com/raulybg" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-200 text-sm font-semibold transition">
           GitHub
         </a>
+        <a href="https://raulybg.github.io/portafolio-raul/" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl border border-red-500/50 hover:bg-red-500/10 text-red-400 text-sm font-semibold transition">Ver mi portafolio ↗</a>
         <a href="mailto:raulybg2007@gmail.com" class="px-5 py-2.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-200 text-sm font-semibold transition">
           Correo
         </a>
